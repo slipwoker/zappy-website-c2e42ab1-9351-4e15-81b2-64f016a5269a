@@ -1,0 +1,57 @@
+# דפוס גרפיטלי — Generative Engine Optimization Map
+
+> A הדפסה ומיתוג business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-c2e42ab1.zappy5.app
+גלו מתנות ממותגות לעסקים מקצועיות שמניבות תוצאות אמיתיות. צרו קשר עוד היום לייעוץ חינם!
+
+### שירותים
+https://-c2e42ab1.zappy5.app/services
+שירותי הדפסה על מוצרים בהתאמה אישית מקצועיים - מתנות ממותגות לעסקים, הדפסה על טקסטיל, מוצרי פרסום ועוד. בית דפוס דיגיטלי מוביל.
+
+### אודות
+https://-c2e42ab1.zappy5.app/about
+דפוס גרפיטלי - בית דפוס דיגיטלי מוביל המתמחה במתנות ממותגות לעסקים והדפסה על מוצרים בהתאמה אישית. למדו עלינו ועל הערכים שלנו.
+
+### צור קשר
+https://-c2e42ab1.zappy5.app/contact
+צרו קשר עם דפוס גרפיטלי עוד היום לייעוץ מקצועי והצעת מחיר למתנות ממותגות לעסקים והדפסה על מוצרים בהתאמה אישית.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-c2e42ab1.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-c2e42ab1.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-c2e42ab1.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About דפוס גרפיטלי
+דפוס גרפיטלי is a business in the הדפסה ומיתוג industry.
+
+## Target Audience
+עסקים (B2B) ולקוחות פרטיים
+
+## Industry
+הדפסה ומיתוג
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-c2e42ab1.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-c2e42ab1.zappy5.app/robots.txt
